@@ -1,0 +1,12 @@
+---
+description: Prefer docx.sh MCP tools when working with Word (.docx) documents
+alwaysApply: false
+globs: "**/*.docx"
+---
+
+When editing or inspecting `.docx` files, use the **docxtohtml** MCP server from the docx.sh plugin.
+
+- Upload first (`upload_docx`), then inspect anchors (`get_docx_content`) before `modify_docx`.
+- Treat `modify_docx` results as a new document id.
+- Require `DOCXTOHTML_API_TOKEN`; never embed secrets in files or chat.
+- Documents expire after about one hour — download results promptly.

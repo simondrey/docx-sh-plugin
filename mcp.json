@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "docxtohtml": {
+      "url": "https://docx.sh/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DOCXTOHTML_API_TOKEN}"
+      }
+    }
+  }
+}

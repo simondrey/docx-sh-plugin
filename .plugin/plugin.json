@@ -1,0 +1,22 @@
+{
+  "name": "docx-sh",
+  "version": "1.0.0",
+  "description": "Word document engine for AI agents. Upload, preview, and edit .docx via the docx.sh MCP API (paid token required).",
+  "author": {
+    "name": "docx.sh",
+    "email": "hello@docx.sh",
+    "url": "https://docx.sh"
+  },
+  "homepage": "https://docx.sh?utm_source=cursor-directory&utm_campaign=plugin",
+  "repository": "https://github.com/simondrey/docx-sh-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "docx",
+    "word",
+    "mcp",
+    "documents",
+    "docx.sh",
+    "document-engine"
+  ]
+}
