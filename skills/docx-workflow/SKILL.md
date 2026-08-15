@@ -9,8 +9,8 @@ When the user asks to work with `.docx` files, use the **docxtohtml** MCP server
 
 ## Prerequisites
 
-- A valid API token from [docx.sh/setup](https://docx.sh/setup?utm_source=cursor-directory&utm_campaign=plugin-skill)
-- Environment variable `DOCXTOHTML_API_TOKEN` set (never hardcode or print the token)
+- A valid API token from [docx.sh/setup](https://docx.sh/setup?utm_source=cursor-marketplace&utm_campaign=plugin-skill) (Account → Credentials; tokens look like `dxht_...`)
+- Token configured via the docx.sh plugin (**Plugins** → **Configure**) or `DOCXTOHTML_API_TOKEN` in the environment — never hardcode or print the token
 
 ## Workflow
 
