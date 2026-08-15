@@ -1,0 +1,4 @@
+{
+  "name": "docx.sh plugin",
+  "install": "node scripts/validate-plugin.mjs"
+}
